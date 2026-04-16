@@ -1,0 +1,14 @@
+[project]
+name = "capstone-slow-brain-worker"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "numpy>=2.4.4",
+    "openai-whisper>=20250625",
+    "opencv-python>=4.13.0.92",
+    "pillow>=12.2.0",
+    "sentence-transformers>=5.4.1",
+    "torch>=2.11.0",
+    "transformers>=5.5.4",
+]
